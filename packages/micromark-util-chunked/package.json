@@ -1,0 +1,32 @@
+{
+  "name": "micromark-util-chunked",
+  "version": "2.0.1",
+  "description": "micromark utility to splice and push with giant arrays",
+  "license": "MIT",
+  "keywords": [
+    "micromark",
+    "util",
+    "utility",
+    "chunk",
+    "splice",
+    "push"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "dev/",
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js"
+  ],
+  "exports": {
+    "development": "./dev/index.js",
+    "default": "./dev/index.js"
+  },
+  "dependencies": {
+    "micromark-util-symbol": "^2.0.0"
+  },
+  "scripts": {
+    "build": "micromark-build"
+  }
+}

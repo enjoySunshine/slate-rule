@@ -1,0 +1,21 @@
+{
+  "name": "micromark-util-encode",
+  "version": "2.0.1",
+  "description": "micromark utility to encode dangerous html characters",
+  "license": "MIT",
+  "keywords": [
+    "micromark",
+    "util",
+    "utility",
+    "html",
+    "encode"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js"
+  ],
+  "exports": "./index.js"
+}

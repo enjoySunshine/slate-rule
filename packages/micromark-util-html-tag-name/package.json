@@ -1,0 +1,22 @@
+{
+  "name": "micromark-util-html-tag-name",
+  "version": "2.0.1",
+  "description": "micromark utility with list of html tag names",
+  "license": "MIT",
+  "keywords": [
+    "micromark",
+    "util",
+    "utility",
+    "html",
+    "tag",
+    "name"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js"
+  ],
+  "exports": "./index.js"
+}

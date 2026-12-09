@@ -1,0 +1,32 @@
+{
+  "name": "micromark-factory-label",
+  "version": "2.0.1",
+  "description": "micromark factory to parse labels (found in media, definitions)",
+  "license": "MIT",
+  "keywords": [
+    "micromark",
+    "factory",
+    "label"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "dev/",
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js"
+  ],
+  "exports": {
+    "development": "./dev/index.js",
+    "default": "./dev/index.js"
+  },
+  "dependencies": {
+    "devlop": "^1.0.0",
+    "micromark-util-character": "^2.0.0",
+    "micromark-util-symbol": "^2.0.0",
+    "micromark-util-types": "^2.0.0"
+  },
+  "scripts": {
+    "build": "micromark-build"
+  }
+}

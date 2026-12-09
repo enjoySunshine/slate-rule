@@ -1,0 +1,32 @@
+{
+  "name": "micromark-util-edit-map",
+  "version": "1.0.0",
+  "description": "micromark utility to batch changes to lists of events",
+  "license": "MIT",
+  "keywords": [
+    "micromark",
+    "util",
+    "utility",
+    "edit",
+    "map",
+    "splice"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "dev/",
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js"
+  ],
+  "exports": {
+    "development": "./dev/index.js",
+    "default": "./dev/index.js"
+  },
+  "dependencies": {
+    "micromark-util-types": "^2.0.0"
+  },
+  "scripts": {
+    "build": "micromark-build"
+  }
+}

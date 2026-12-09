@@ -1,0 +1,37 @@
+{
+  "name": "micromark-util-decode-string",
+  "version": "2.0.1",
+  "description": "micromark utility to decode markdown strings",
+  "license": "MIT",
+  "keywords": [
+    "micromark",
+    "util",
+    "utility",
+    "decode",
+    "character",
+    "reference",
+    "escape",
+    "string"
+  ],
+  "sideEffects": false,
+  "type": "module",
+  "files": [
+    "dev/",
+    "index.d.ts.map",
+    "index.d.ts",
+    "index.js"
+  ],
+  "exports": {
+    "development": "./dev/index.js",
+    "default": "./dev/index.js"
+  },
+  "dependencies": {
+    "micromark-util-character": "^2.0.0",
+    "micromark-util-decode-numeric-character-reference": "^2.0.0",
+    "micromark-util-symbol": "^2.0.0",
+    "decode-named-character-reference": "^1.0.0"
+  },
+  "scripts": {
+    "build": "micromark-build"
+  }
+}
