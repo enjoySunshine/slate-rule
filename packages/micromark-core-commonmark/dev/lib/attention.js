@@ -79,11 +79,19 @@ function resolveAllAttention(events, context) {
           }
 
           // Number of markers to use from the sequence.
+          const openSize =
+            events[open][1].end.offset - events[open][1].start.offset
+          const closeSize =
+            events[index][1].end.offset - events[index][1].start.offset
+
+          // Runs of exactly three markers on both sides resolve as one bold
+          // group that consumes the whole runs, so no outer emphasis is left.
           const use =
-            events[open][1].end.offset - events[open][1].start.offset > 1 &&
-            events[index][1].end.offset - events[index][1].start.offset > 1
-              ? 2
-              : 1
+            openSize === 3 && closeSize === 3
+              ? 3
+              : openSize > 1 && closeSize > 1
+                ? 2
+                : 1
 
           const start = {...events[open][1].end}
           const end = {...events[index][1].start}

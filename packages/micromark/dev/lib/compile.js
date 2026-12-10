@@ -1058,7 +1058,7 @@ export function compile(options) {
    * @returns {undefined}
    */
   function onenterstrong() {
-    tag('<strong>')
+    tag('<b>')
   }
 
   /**
@@ -1088,7 +1088,7 @@ export function compile(options) {
    * @returns {undefined}
    */
   function onexitstrong() {
-    tag('</strong>')
+    tag('</b>')
   }
 
   /**
